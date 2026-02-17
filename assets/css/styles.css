@@ -51,7 +51,6 @@
 .dark-theme h1,
 .dark-theme h2,
 .dark-theme h3 {
-  letter-spacing: 5px;
   font-weight: normal;
 }
 
@@ -261,7 +260,7 @@ section {
 }
 
 #section-stranger-things-gallery .container h2 {
-  width: 800px;
+  max-width: 800px;
 }
 
 #section-stranger-things-gallery .gallery-container {

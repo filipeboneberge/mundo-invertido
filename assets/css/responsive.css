@@ -1,0 +1,81 @@
+@media screen and (max-width: 992px) {
+    #section-stranger-things-gallery {
+  background: none;
+}
+}
+
+@media  screen and (max-width: 768px) {
+
+
+    p {
+        text-align: center;
+        padding: 20px;
+    }
+
+    h1, h2, h3 {
+        font-size: 2.5rem;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .world-characters#bottom-characters {
+        height: 250px;
+    }
+
+    section {
+        flex-direction: column;
+    }
+
+    #section-inverted-world .section-texts h2 {
+    max-width: 100%;
+    }
+
+    #section-inverted-world .section-texts {
+    width: 100%;
+    }
+
+    #section-stranger-things-trailer .section-texts {
+    width: 100%;
+    text-align: center;
+    }
+
+    #section-stranger-things-gallery .container h2 {
+    text-align: center;
+    max-width: 800px;
+    }
+
+    #section-stranger-things-gallery .gallery-container {
+    flex-direction: column;
+    align-items: center;
+    }
+
+    #section-form h2 {
+    width: 100%;
+    }
+
+    #section-form .form-content {
+    flex-direction: column;
+    }
+
+    #section-form .form-container::after {
+    left: 8px;
+    }
+
+    #section-form .form-content h3 {
+        text-align: center;
+    }
+
+    #section-form .form-container form {
+    padding: 15px;
+    }
+
+    iframe {
+        width: 85%;
+    }
+
+    footer::before, footer::after {
+    width: 40%;
+    bottom: -100px;
+    }
+}
+
